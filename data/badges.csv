@@ -1,0 +1,19 @@
+badge_key,tier,name,emoji,blurb,hint,group,award_mode,colour,ord
+scene-tree,badge,Scene Builder,🌳,Builds a scene from nodes and understands the tree,Finish chapter 1 and save a scene with a child node,godot,auto,#4F78DB,10
+reusable-scene,badge,Prefab Maker,🧩,Makes a scene that can be reused as a node,Finish chapter 2 and save a Card scene of your own,godot,auto,#4F78DB,20
+first-script,badge,Script Writer,📜,Attaches a script and uses _ready and variables,Finish chapter 3 with a script that runs without errors,godot,auto,#4F78DB,30
+signals,badge,Signal Sender,📡,Declares emits and connects a custom signal,Finish chapter 4 and emit a signal of your own,godot,auto,#7A5AF0,40
+instancing,badge,Cloner,♾️,Creates scene instances while the game is running,Finish chapter 5 and build a board from code,godot,auto,#7A5AF0,50
+game-state,badge,Rule Maker,⚖️,Holds game state and uses await without freezing,Finish chapter 6 with a playable game,godot,auto,#7A5AF0,60
+csv-data,badge,Data Wrangler,🗂️,Reads a CSV file and turns rows into game objects,Finish chapter 7 and load your own deck,data,auto,#2E9E6B,70
+export-vars,badge,Configurator,🎛️,Uses export so a game can be changed without code,Finish chapter 8 and change the board from the Inspector,godot,auto,#2E9E6B,80
+version-control,badge,Committer,🔀,Commits and pushes work to a remote repository,Push three or more commits,tools,auto-plus,#2E9E6B,90
+debugging,badge,Bug Hunter,🔍,Reads an error message and fixes the cause,Fix a runtime error without being told the answer,tools,teacher,#E2574C,100
+godot-foundations,credential,Godot Foundations,🏅,Can build a small complete Godot application,Earn all eight course badges and submit a working game,credential,teacher,#B8860B,200
+data-driven-app,credential,Data-Driven Application,🗄️,Builds an application whose content comes from an external file,Earn Data Wrangler and Configurator and ship an original deck,credential,teacher,#B8860B,210
+independent-project,credential,Independent Project,🚀,Designs and ships a project of their own,Submit a working project that is not from the course,credential,teacher,#B8860B,220
+kept-going,highlight,Kept Going,🧗,Came back to a problem after being stuck and solved it,Keep at something hard across more than one lesson,persistence,teacher,#E8912D,300
+helped-a-classmate,highlight,Good Teammate,🤝,Explained something to another student who then got it,Help someone else understand something you worked out,collaboration,teacher,#E8912D,310
+quick-start,highlight,Off the Mark,⚡,Started work without being asked three lessons running,Get started on your own three lessons in a row,persistence,auto-plus,#E8912D,320
+asked-well,highlight,Good Question,💡,Asked a question that helped the whole class,Ask the question everyone else was also wondering,collaboration,teacher,#E8912D,330
+finished-early,highlight,Ahead of the Pack,🏃,Completed the core task and extended it unprompted,Finish the task then make it better without being asked,initiative,teacher,#E8912D,340

@@ -1,0 +1,24 @@
+badge_key,student_id,class_id,student_name,class_code,evidence,awarded_by,ts
+scene-tree,1,1,Ada L,MA0902G,"{""source"":""lesson"",""path"":""/lesson/01/""}",system,2026-07-14T01:12:00+00:00
+reusable-scene,1,1,Ada L,MA0902G,"{""source"":""lesson"",""path"":""/lesson/02/""}",system,2026-07-15T02:03:00+00:00
+first-script,1,1,Ada L,MA0902G,"{""source"":""lesson"",""path"":""/lesson/03/""}",system,2026-07-16T01:44:00+00:00
+signals,1,1,Ada L,MA0902G,"{""note"":""Explained signals back to me correctly""}",teacher,2026-07-18T03:20:00+00:00
+instancing,1,1,Ada L,MA0902G,"{""source"":""lesson"",""path"":""/lesson/05/""}",system,2026-07-21T01:30:00+00:00
+debugging,1,1,Ada L,MA0902G,"{""note"":""Found a null error unaided""}",teacher,2026-07-21T03:02:00+00:00
+kept-going,1,1,Ada L,MA0902G,"{""note"":""Stuck on @onready for two lessons then got it""}",teacher,2026-07-21T03:05:00+00:00
+helped-a-classmate,1,1,Ada L,MA0902G,"{""note"":""Walked Boris through mouse filter""}",teacher,2026-07-22T02:15:00+00:00
+scene-tree,2,1,Boris K,MA0902G,"{""source"":""lesson"",""path"":""/lesson/01/""}",system,2026-07-14T01:20:00+00:00
+reusable-scene,2,1,Boris K,MA0902G,"{""source"":""lesson"",""path"":""/lesson/02/""}",system,2026-07-16T01:50:00+00:00
+first-script,2,1,Boris K,MA0902G,"{""source"":""lesson"",""path"":""/lesson/03/""}",system,2026-07-18T01:10:00+00:00
+quick-start,2,1,Boris K,MA0902G,"{""note"":""Three lessons running""}",teacher,2026-07-18T03:30:00+00:00
+scene-tree,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/01/""}",system,2026-07-14T01:05:00+00:00
+reusable-scene,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/02/""}",system,2026-07-14T02:40:00+00:00
+first-script,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/03/""}",system,2026-07-15T01:15:00+00:00
+signals,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/04/""}",system,2026-07-15T03:00:00+00:00
+instancing,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/05/""}",system,2026-07-16T01:20:00+00:00
+game-state,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/06/""}",system,2026-07-18T01:40:00+00:00
+csv-data,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/07/""}",system,2026-07-21T01:25:00+00:00
+export-vars,7,2,Chen W,MA0902M,"{""source"":""lesson"",""path"":""/lesson/08/""}",system,2026-07-21T02:50:00+00:00
+version-control,7,2,Chen W,MA0902M,"{""commits"":4,""repo"":""matching-game""}",system,2026-07-22T01:10:00+00:00
+godot-foundations,7,2,Chen W,MA0902M,"{""note"":""Submitted a working matching game""}",teacher,2026-07-22T03:40:00+00:00
+finished-early,7,2,Chen W,MA0902M,"{""note"":""Added a turn limit unprompted""}",teacher,2026-07-22T03:42:00+00:00
